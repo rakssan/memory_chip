@@ -1,0 +1,1296 @@
+[06/25 12:01:12      0s] 
+[06/25 12:01:12      0s] Cadence Innovus(TM) Implementation System.
+[06/25 12:01:12      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[06/25 12:01:12      0s] 
+[06/25 12:01:12      0s] Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
+[06/25 12:01:12      0s] Options:	
+[06/25 12:01:12      0s] Date:		Thu Jun 25 12:01:12 2026
+[06/25 12:01:12      0s] Host:		cadence (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (8cores*16cpus*Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz 16384KB)
+[06/25 12:01:12      0s] OS:		Red Hat Enterprise Linux release 8.7 (Ootpa)
+[06/25 12:01:12      0s] 
+[06/25 12:01:12      0s] License:
+[06/25 12:01:12      0s] 		[12:01:12.095545] Configured Lic search path (21.01-s002): 5280@cadence
+
+[06/25 12:01:12      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[06/25 12:01:12      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[06/25 12:01:24     11s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+[06/25 12:01:27     13s] @(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+[06/25 12:01:27     13s] @(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+[06/25 12:01:27     13s] @(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+[06/25 12:01:27     13s] @(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+[06/25 12:01:27     13s] @(#)CDS: CPE v21.15-s076
+[06/25 12:01:27     13s] @(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+[06/25 12:01:27     13s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[06/25 12:01:27     13s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[06/25 12:01:27     13s] @(#)CDS: RCDB 11.15.0
+[06/25 12:01:27     13s] @(#)CDS: STYLUS 21.12-s013_1 (08/15/2022 08:25 PDT)
+[06/25 12:01:27     13s] @(#)CDS: SystemPlanner-21.15Rel-8720 (21.15) (2022-08-22 18:31:54+0800)
+[06/25 12:01:27     13s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_1282481_cadence_vlsi22_zRLqTu.
+
+[06/25 12:01:27     13s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[06/25 12:01:29     15s] 
+[06/25 12:01:29     15s] **INFO:  MMMC transition support version v31-84 
+[06/25 12:01:29     15s] 
+[06/25 12:01:29     15s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[06/25 12:01:29     15s] <CMD> suppressMessage ENCEXT-2799
+[06/25 12:01:29     15s] <CMD> getVersion
+[06/25 12:01:29     15s] <CMD> getVersion
+[06/25 12:01:29     15s] <CMD> getVersion
+[06/25 12:01:29     15s] [INFO] Loading PVS 22.20 fill procedures
+[06/25 12:01:30     16s] <CMD> win
+[06/25 12:03:52     28s] <CMD> encMessage warning 0
+[06/25 12:03:52     28s] Suppress "**WARN ..." messages.
+[06/25 12:03:52     28s] <CMD> encMessage debug 0
+[06/25 12:03:52     28s] <CMD> is_common_ui_mode
+[06/25 12:03:52     28s] <CMD> restoreDesign /home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat memory
+[06/25 12:03:52     28s] #% Begin load design ... (date=06/25 12:03:52, mem=970.9M)
+[06/25 12:03:53     29s] Set Default Input Pin Transition as 0.1 ps.
+[06/25 12:03:53     29s] Loading design 'memory' saved by 'Innovus' '21.15-s110_1' on 'Wed Jun 24 15:25:18 2026'.
+[06/25 12:03:53     29s] % Begin Load MMMC data ... (date=06/25 12:03:53, mem=974.9M)
+[06/25 12:03:53     29s] % End Load MMMC data ... (date=06/25 12:03:53, total cpu=0:00:00.0, real=0:00:00.0, peak res=975.7M, current mem=975.7M)
+[06/25 12:03:53     29s] 
+[06/25 12:03:53     29s] Loading LEF file /home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/libs/lef/gsclib090_translated.lef ...
+[06/25 12:03:53     29s] **WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+[06/25 12:03:53     29s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[06/25 12:03:53     29s] **WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+[06/25 12:03:53     29s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[06/25 12:03:53     29s] Set DBUPerIGU to M2 pitch 580.
+[06/25 12:03:53     29s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[06/25 12:03:53     29s] Type 'man IMPLF-200' for more detail.
+[06/25 12:03:53     29s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[06/25 12:03:53     29s] Loading view definition file from /home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/viewDefinition.tcl
+[06/25 12:03:53     29s] Reading slow timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/slow.lib' ...
+[06/25 12:03:53     29s] Read 479 cells in library 'slow' 
+[06/25 12:03:53     29s] Reading fast timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/fast.lib' ...
+[06/25 12:03:54     30s] Read 479 cells in library 'fast' 
+[06/25 12:03:54     30s] Ending "PreSetAnalysisView" (total cpu=0:00:00.8, real=0:00:01.0, peak res=1054.4M, current mem=996.3M)
+[06/25 12:03:54     30s] *** End library_loading (cpu=0.01min, real=0.02min, mem=31.0M, fe_cpu=0.51min, fe_real=2.70min, fe_mem=1068.5M) ***
+[06/25 12:03:54     30s] % Begin Load netlist data ... (date=06/25 12:03:54, mem=996.3M)
+[06/25 12:03:54     30s] *** Begin netlist parsing (mem=1068.5M) ***
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[06/25 12:03:54     30s] Type 'man IMPVL-159' for more detail.
+[06/25 12:03:54     30s] **WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+[06/25 12:03:54     30s] To increase the message display limit, refer to the product command reference manual.
+[06/25 12:03:54     30s] Created 479 new cells from 2 timing libraries.
+[06/25 12:03:54     30s] Reading netlist ...
+[06/25 12:03:54     30s] Backslashed names will retain backslash and a trailing blank character.
+[06/25 12:03:54     30s] Reading verilogBinary netlist '/home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/memory.v.bin'
+[06/25 12:03:54     30s] 
+[06/25 12:03:54     30s] *** Memory Usage v#1 (Current mem = 1075.547M, initial mem = 483.863M) ***
+[06/25 12:03:54     30s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1075.5M) ***
+[06/25 12:03:54     30s] % End Load netlist data ... (date=06/25 12:03:54, total cpu=0:00:00.0, real=0:00:00.0, peak res=1010.4M, current mem=1010.4M)
+[06/25 12:03:54     30s] Top level cell is memory.
+[06/25 12:03:54     30s] Hooked 958 DB cells to tlib cells.
+[06/25 12:03:54     30s] Ending "BindLib:" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1020.1M, current mem=1020.1M)
+[06/25 12:03:54     30s] Starting recursive module instantiation check.
+[06/25 12:03:54     30s] No recursion found.
+[06/25 12:03:54     30s] Building hierarchical netlist for Cell memory ...
+[06/25 12:03:54     30s] *** Netlist is unique.
+[06/25 12:03:54     30s] Setting Std. cell height to 5220 DBU (smallest netlist inst).
+[06/25 12:03:54     30s] ** info: there are 967 modules.
+[06/25 12:03:54     30s] ** info: there are 737 stdCell insts.
+[06/25 12:03:54     30s] 
+[06/25 12:03:54     30s] *** Memory Usage v#1 (Current mem = 1122.961M, initial mem = 483.863M) ***
+[06/25 12:03:54     30s] *info: set bottom ioPad orient R0
+[06/25 12:03:54     30s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[06/25 12:03:54     30s] Type 'man IMPFP-3961' for more detail.
+[06/25 12:03:54     30s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[06/25 12:03:54     30s] Type 'man IMPFP-3961' for more detail.
+[06/25 12:03:54     30s] Horizontal Layer M1 offset = 290 (derived)
+[06/25 12:03:54     30s] Vertical Layer M2 offset = 290 (derived)
+[06/25 12:03:54     30s] Start create_tracks
+[06/25 12:03:54     30s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[06/25 12:03:54     30s] Loading preference file /home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/gui.pref.tcl ...
+[06/25 12:03:54     30s] **WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
+[06/25 12:03:54     30s] Type 'man IMPOPT-3602' for more detail.
+[06/25 12:03:54     30s] Effort level <high> specified for reg2reg path_group
+[06/25 12:03:54     30s] **WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+[06/25 12:03:54     30s] #WARNING (NRIF-90) Option setNanoRouteMode -routeBottomRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -bottomRoutingLayer instead.
+[06/25 12:03:54     30s] #WARNING (NRIF-91) Option setNanoRouteMode -routeTopRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -topRoutingLayer instead.
+[06/25 12:03:54     30s] AAE_INFO: switching -siAware from false to true ...
+[06/25 12:03:54     30s] AAE_INFO: The setting is changed from false to true in setDelayCalMode -SIAware
+[06/25 12:03:54     30s] addRing command will ignore shorts while creating rings.
+[06/25 12:03:54     30s] addRing command will disallow rings to go over rows.
+[06/25 12:03:54     30s] addRing command will consider rows while creating rings.
+[06/25 12:03:54     30s] The ring targets are set to core/block ring wires.
+[06/25 12:03:54     30s] addStripe will allow jog to connect padcore ring and block ring.
+[06/25 12:03:54     30s] 
+[06/25 12:03:54     30s] Stripes will not extend to closest target.
+[06/25 12:03:54     30s] When breaking rings, the power planner will consider the existence of blocks.
+[06/25 12:03:54     30s] addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+[06/25 12:03:54     30s] The entire stripe set will break at the domain if one of the nets is not in the domain.
+[06/25 12:03:54     30s] Stripes will not be created over regions without power planning wires.
+[06/25 12:03:54     30s] Offset for stripe breaking is set to 0.
+[06/25 12:03:54     30s] Stripes will stop at the boundary of the specified area.
+[06/25 12:03:54     30s] The power planner will set stripe antenna targets to none (no trimming allowed).
+[06/25 12:03:54     30s] Change floorplan default-technical-site to 'gsclib090site'.
+[06/25 12:03:54     30s] Extraction setup Delayed 
+[06/25 12:03:54     30s] *Info: initialize multi-corner CTS.
+[06/25 12:03:54     30s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1287.4M, current mem=1045.4M)
+[06/25 12:03:54     30s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[06/25 12:03:54     30s] 
+[06/25 12:03:54     30s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[06/25 12:03:54     30s] Summary for sequential cells identification: 
+[06/25 12:03:54     30s]   Identified SBFF number: 112
+[06/25 12:03:54     30s]   Identified MBFF number: 0
+[06/25 12:03:54     30s]   Identified SB Latch number: 0
+[06/25 12:03:54     30s]   Identified MB Latch number: 0
+[06/25 12:03:54     30s]   Not identified SBFF number: 8
+[06/25 12:03:54     30s]   Not identified MBFF number: 0
+[06/25 12:03:54     30s]   Not identified SB Latch number: 0
+[06/25 12:03:54     30s]   Not identified MB Latch number: 0
+[06/25 12:03:54     30s]   Number of sequential cells which are not FFs: 32
+[06/25 12:03:54     30s] Total number of combinational cells: 317
+[06/25 12:03:54     30s] Total number of sequential cells: 152
+[06/25 12:03:54     30s] Total number of tristate cells: 10
+[06/25 12:03:54     30s] Total number of level shifter cells: 0
+[06/25 12:03:54     30s] Total number of power gating cells: 0
+[06/25 12:03:54     30s] Total number of isolation cells: 0
+[06/25 12:03:54     30s] Total number of power switch cells: 0
+[06/25 12:03:54     30s] Total number of pulse generator cells: 0
+[06/25 12:03:54     30s] Total number of always on buffers: 0
+[06/25 12:03:54     30s] Total number of retention cells: 0
+[06/25 12:03:54     30s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[06/25 12:03:54     30s] Total number of usable buffers: 16
+[06/25 12:03:54     30s] List of unusable buffers:
+[06/25 12:03:54     30s] Total number of unusable buffers: 0
+[06/25 12:03:54     30s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[06/25 12:03:54     30s] Total number of usable inverters: 19
+[06/25 12:03:54     30s] List of unusable inverters:
+[06/25 12:03:54     30s] Total number of unusable inverters: 0
+[06/25 12:03:54     30s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[06/25 12:03:54     30s] Total number of identified usable delay cells: 8
+[06/25 12:03:54     30s] List of identified unusable delay cells:
+[06/25 12:03:54     30s] Total number of identified unusable delay cells: 0
+[06/25 12:03:54     30s] 
+[06/25 12:03:54     30s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[06/25 12:03:54     30s] 
+[06/25 12:03:54     30s] TimeStamp Deleting Cell Server Begin ...
+[06/25 12:03:54     30s] 
+[06/25 12:03:54     30s] TimeStamp Deleting Cell Server End ...
+[06/25 12:03:54     30s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1295.9M, current mem=1295.9M)
+[06/25 12:03:54     30s] 
+[06/25 12:03:54     30s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[06/25 12:03:54     30s] Summary for sequential cells identification: 
+[06/25 12:03:54     30s]   Identified SBFF number: 112
+[06/25 12:03:54     30s]   Identified MBFF number: 0
+[06/25 12:03:54     30s]   Identified SB Latch number: 0
+[06/25 12:03:54     30s]   Identified MB Latch number: 0
+[06/25 12:03:54     30s]   Not identified SBFF number: 8
+[06/25 12:03:54     30s]   Not identified MBFF number: 0
+[06/25 12:03:54     30s]   Not identified SB Latch number: 0
+[06/25 12:03:54     30s]   Not identified MB Latch number: 0
+[06/25 12:03:54     30s]   Number of sequential cells which are not FFs: 32
+[06/25 12:03:54     30s] 
+[06/25 12:03:54     30s] Trim Metal Layers:
+[06/25 12:03:54     30s]  Visiting view : worst_case
+[06/25 12:03:54     30s]    : PowerDomain = none : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[06/25 12:03:54     30s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[06/25 12:03:54     30s]  Visiting view : best_case
+[06/25 12:03:54     30s]    : PowerDomain = none : Weighted F : unweighted  = 12.10 (1.000) with rcCorner = 0
+[06/25 12:03:54     30s]    : PowerDomain = none : Weighted F : unweighted  = 11.00 (1.000) with rcCorner = -1
+[06/25 12:03:54     30s] 
+[06/25 12:03:54     30s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[06/25 12:03:54     30s] 
+[06/25 12:03:54     30s] TimeStamp Deleting Cell Server Begin ...
+[06/25 12:03:54     30s] 
+[06/25 12:03:54     30s] TimeStamp Deleting Cell Server End ...
+[06/25 12:03:54     30s] Reading floorplan file - /home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/memory.fp.gz (mem = 1373.1M).
+[06/25 12:03:54     30s] % Begin Load floorplan data ... (date=06/25 12:03:54, mem=1297.8M)
+[06/25 12:03:55     30s] *info: reset 792 existing net BottomPreferredLayer and AvoidDetour
+[06/25 12:03:55     30s] Deleting old partition specification.
+[06/25 12:03:55     30s] Set FPlanBox to (0 0 268540 263900)
+[06/25 12:03:55     30s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[06/25 12:03:55     30s] Type 'man IMPFP-3961' for more detail.
+[06/25 12:03:55     30s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[06/25 12:03:55     30s] Type 'man IMPFP-3961' for more detail.
+[06/25 12:03:55     30s] Horizontal Layer M1 offset = 290 (derived)
+[06/25 12:03:55     30s] Vertical Layer M2 offset = 290 (derived)
+[06/25 12:03:55     30s] Start create_tracks
+[06/25 12:03:55     30s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[06/25 12:03:55     30s]  ... processed partition successfully.
+[06/25 12:03:55     30s] Reading binary special route file /home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/memory.fp.spr.gz (Created by Innovus v21.15-s110_1 on Wed Jun 24 15:25:17 2026, version: 1)
+[06/25 12:03:55     30s] Convert 0 swires and 0 svias from compressed groups
+[06/25 12:03:55     30s] 16 swires and 30 svias were compressed
+[06/25 12:03:55     30s] 16 swires and 30 svias were decompressed from small or sparse groups
+[06/25 12:03:55     30s] Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1297.8M, current mem=1297.8M)
+[06/25 12:03:55     30s] Extracting standard cell pins and blockage ...... 
+[06/25 12:03:55     30s] Pin and blockage extraction finished
+[06/25 12:03:55     30s] % End Load floorplan data ... (date=06/25 12:03:55, total cpu=0:00:00.0, real=0:00:01.0, peak res=1300.5M, current mem=1300.5M)
+[06/25 12:03:55     30s] Reading congestion map file /home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/memory.route.congmap.gz ...
+[06/25 12:03:55     30s] % Begin Load SymbolTable ... (date=06/25 12:03:55, mem=1300.8M)
+[06/25 12:03:55     30s] routingBox: (0 0) (268540 263900)
+[06/25 12:03:55     30s] coreBox:    (14500 14500) (254040 249400)
+[06/25 12:03:55     30s] Un-suppress "**WARN ..." messages.
+[06/25 12:03:55     30s] % End Load SymbolTable ... (date=06/25 12:03:55, total cpu=0:00:00.0, real=0:00:00.0, peak res=1301.8M, current mem=1301.8M)
+[06/25 12:03:55     30s] Loading place ...
+[06/25 12:03:55     30s] % Begin Load placement data ... (date=06/25 12:03:55, mem=1301.8M)
+[06/25 12:03:55     30s] Reading placement file - /home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/memory.place.gz.
+[06/25 12:03:55     30s] ** Reading stdCellPlacement_binary (Created by Innovus v21.15-s110_1 on Wed Jun 24 15:25:18 2026, version# 2) ...
+[06/25 12:03:55     30s] Read Views for adaptive view pruning ...
+[06/25 12:03:55     30s] Read 0 views from Binary DB for adaptive view pruning
+[06/25 12:03:55     30s] *** Checked 2 GNC rules.
+[06/25 12:03:55     30s] *** applyConnectGlobalNets disabled.
+[06/25 12:03:55     30s] *** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1374.1M) ***
+[06/25 12:03:55     30s] Total net length = 1.168e+04 (5.693e+03 5.985e+03) (ext = 1.961e+03)
+[06/25 12:03:55     31s] % End Load placement data ... (date=06/25 12:03:55, total cpu=0:00:00.0, real=0:00:00.0, peak res=1302.6M, current mem=1302.5M)
+[06/25 12:03:55     31s] Reading PG file /home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/memory.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on       Wed Jun 24 15:25:17 2026)
+[06/25 12:03:55     31s] *** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1371.1M) ***
+[06/25 12:03:55     31s] % Begin Load routing data ... (date=06/25 12:03:55, mem=1302.9M)
+[06/25 12:03:55     31s] Reading routing file - /home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/memory.route.gz.
+[06/25 12:03:55     31s] Reading Innovus routing data (Created by Innovus v21.15-s110_1 on Wed Jun 24 15:25:18 2026 Format: 20.1) ...
+[06/25 12:03:55     31s] *** Total 792 nets are successfully restored.
+[06/25 12:03:55     31s] *** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1372.1M) ***
+[06/25 12:03:55     31s] % End Load routing data ... (date=06/25 12:03:55, total cpu=0:00:00.0, real=0:00:00.0, peak res=1305.2M, current mem=1304.4M)
+[06/25 12:03:55     31s] TAT_INFO: restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+[06/25 12:03:55     31s] Reading property file /home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/memory.prop
+[06/25 12:03:55     31s] *** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1375.1M) ***
+[06/25 12:03:55     31s] Reading dirtyarea snapshot file /home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/memory.db.da.gz (Create by Innovus v21.15-s110_1 on Wed Jun 24 15:25:18 2026, version: 4).
+[06/25 12:03:55     31s] Set Default Input Pin Transition as 0.1 ps.
+[06/25 12:03:56     31s] eee: readRCCornerMetaData, file read unsuccessful: /home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/extraction/extractionMetaData.gz
+[06/25 12:03:56     31s] Extraction setup Started 
+[06/25 12:03:56     31s] 
+[06/25 12:03:56     31s] Trim Metal Layers:
+[06/25 12:03:56     31s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[06/25 12:03:56     31s] **WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
+[06/25 12:03:56     31s] Type 'man IMPEXT-6202' for more detail.
+[06/25 12:03:56     31s] Reading Capacitance Table File /home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/libs/mmmc/gpdk090.lef.extended.CapTbl ...
+[06/25 12:03:56     31s] Cap table was created using Encounter 05.20-s112_1.
+[06/25 12:03:56     31s] Process name: gpdk090_9l.
+[06/25 12:03:56     31s] Importing multi-corner RC tables ... 
+[06/25 12:03:56     31s] Summary of Active RC-Corners : 
+[06/25 12:03:56     31s]  
+[06/25 12:03:56     31s]  Analysis View: worst_case
+[06/25 12:03:56     31s]     RC-Corner Name        : rc_corner
+[06/25 12:03:56     31s]     RC-Corner Index       : 0
+[06/25 12:03:56     31s]     RC-Corner Temperature : 125 Celsius
+[06/25 12:03:56     31s]     RC-Corner Cap Table   : '/home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/libs/mmmc/gpdk090.lef.extended.CapTbl'
+[06/25 12:03:56     31s]     RC-Corner PreRoute Res Factor         : 1
+[06/25 12:03:56     31s]     RC-Corner PreRoute Cap Factor         : 1
+[06/25 12:03:56     31s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[06/25 12:03:56     31s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[06/25 12:03:56     31s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[06/25 12:03:56     31s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[06/25 12:03:56     31s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[06/25 12:03:56     31s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[06/25 12:03:56     31s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[06/25 12:03:56     31s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[06/25 12:03:56     31s]     RC-Corner Technology file: '/home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+[06/25 12:03:56     31s]  
+[06/25 12:03:56     31s]  Analysis View: best_case
+[06/25 12:03:56     31s]     RC-Corner Name        : rc_corner
+[06/25 12:03:56     31s]     RC-Corner Index       : 0
+[06/25 12:03:56     31s]     RC-Corner Temperature : 125 Celsius
+[06/25 12:03:56     31s]     RC-Corner Cap Table   : '/home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/libs/mmmc/gpdk090.lef.extended.CapTbl'
+[06/25 12:03:56     31s]     RC-Corner PreRoute Res Factor         : 1
+[06/25 12:03:56     31s]     RC-Corner PreRoute Cap Factor         : 1
+[06/25 12:03:56     31s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[06/25 12:03:56     31s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[06/25 12:03:56     31s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[06/25 12:03:56     31s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[06/25 12:03:56     31s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[06/25 12:03:56     31s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[06/25 12:03:56     31s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[06/25 12:03:56     31s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[06/25 12:03:56     31s]     RC-Corner Technology file: '/home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+[06/25 12:03:56     31s] 
+[06/25 12:03:56     31s] Trim Metal Layers:
+[06/25 12:03:56     31s] LayerId::1 widthSet size::4
+[06/25 12:03:56     31s] LayerId::2 widthSet size::4
+[06/25 12:03:56     31s] LayerId::3 widthSet size::4
+[06/25 12:03:56     31s] LayerId::4 widthSet size::4
+[06/25 12:03:56     31s] LayerId::5 widthSet size::4
+[06/25 12:03:56     31s] LayerId::6 widthSet size::4
+[06/25 12:03:56     31s] LayerId::7 widthSet size::4
+[06/25 12:03:56     31s] LayerId::8 widthSet size::4
+[06/25 12:03:56     31s] LayerId::9 widthSet size::3
+[06/25 12:03:56     31s] eee: pegSigSF::1.070000
+[06/25 12:03:56     31s] Initializing multi-corner capacitance tables ... 
+[06/25 12:03:56     31s] Initializing multi-corner resistance tables ...
+[06/25 12:03:56     31s] eee: l::1 avDens::0.098907 usedTrk::267.048275 availTrk::2700.000000 sigTrk::267.048275
+[06/25 12:03:56     31s] eee: l::2 avDens::0.163121 usedTrk::469.787048 availTrk::2880.000000 sigTrk::469.787048
+[06/25 12:03:56     31s] eee: l::3 avDens::0.120605 usedTrk::325.634596 availTrk::2700.000000 sigTrk::325.634596
+[06/25 12:03:56     31s] eee: l::4 avDens::0.033638 usedTrk::78.712395 availTrk::2340.000000 sigTrk::78.712395
+[06/25 12:03:56     31s] eee: l::5 avDens::0.005257 usedTrk::2.365805 availTrk::450.000000 sigTrk::2.365805
+[06/25 12:03:56     31s] eee: l::6 avDens::0.003086 usedTrk::0.277778 availTrk::90.000000 sigTrk::0.277778
+[06/25 12:03:56     31s] eee: l::7 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[06/25 12:03:56     31s] eee: l::8 avDens::0.138751 usedTrk::62.437912 availTrk::450.000000 sigTrk::62.437912
+[06/25 12:03:56     31s] eee: l::9 avDens::0.056224 usedTrk::20.240651 availTrk::360.000000 sigTrk::20.240651
+[06/25 12:03:56     31s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.230493 uaWl=1.000000 uaWlH=0.088678 aWlH=0.000000 lMod=0 pMax=0.809600 pMod=83 wcR=0.700000 newSi=0.001600 wHLS=1.750000 siPrev=0 viaL=0.000000
+[06/25 12:03:56     31s] Start generating vias ..
+[06/25 12:03:56     31s] #create default rule from bind_ndr_rule rule=0x7fbb75b47450 0x7fbb5eea8ff0
+[06/25 12:03:56     31s] ### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1
+[06/25 12:03:56     31s] #Skip building auto via since it is not turned on.
+[06/25 12:03:56     31s] Extracting standard cell pins and blockage ...... 
+[06/25 12:03:56     31s] Pin and blockage extraction finished
+[06/25 12:03:56     31s] Via generation completed.
+[06/25 12:03:56     31s] % Begin Load power constraints ... (date=06/25 12:03:56, mem=1320.4M)
+[06/25 12:03:56     31s] % End Load power constraints ... (date=06/25 12:03:56, total cpu=0:00:00.0, real=0:00:00.0, peak res=1327.4M, current mem=1327.4M)
+[06/25 12:03:56     31s] % Begin load AAE data ... (date=06/25 12:03:56, mem=1349.5M)
+[06/25 12:03:56     31s] AAE DB initialization (MEM=1442.12 CPU=0:00:00.0 REAL=0:00:00.0) 
+[06/25 12:03:56     31s] % End load AAE data ... (date=06/25 12:03:56, total cpu=0:00:00.4, real=0:00:00.0, peak res=1355.9M, current mem=1355.9M)
+[06/25 12:03:56     31s] Restoring CCOpt config...
+[06/25 12:03:56     31s] 
+[06/25 12:03:56     31s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[06/25 12:03:56     31s] Summary for sequential cells identification: 
+[06/25 12:03:56     31s]   Identified SBFF number: 112
+[06/25 12:03:56     31s]   Identified MBFF number: 0
+[06/25 12:03:56     31s]   Identified SB Latch number: 0
+[06/25 12:03:56     31s]   Identified MB Latch number: 0
+[06/25 12:03:56     31s]   Not identified SBFF number: 8
+[06/25 12:03:56     31s]   Not identified MBFF number: 0
+[06/25 12:03:56     31s]   Not identified SB Latch number: 0
+[06/25 12:03:56     31s]   Not identified MB Latch number: 0
+[06/25 12:03:56     31s]   Number of sequential cells which are not FFs: 32
+[06/25 12:03:56     31s]  Visiting view : worst_case
+[06/25 12:03:56     31s]    : PowerDomain = none : Weighted F : unweighted  = 36.00 (1.000) with rcCorner = 0
+[06/25 12:03:56     31s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[06/25 12:03:56     31s]  Visiting view : best_case
+[06/25 12:03:56     31s]    : PowerDomain = none : Weighted F : unweighted  = 12.10 (1.000) with rcCorner = 0
+[06/25 12:03:56     31s]    : PowerDomain = none : Weighted F : unweighted  = 11.00 (1.000) with rcCorner = -1
+[06/25 12:03:56     31s] 
+[06/25 12:03:56     31s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[06/25 12:03:56     32s]   Extracting original clock gating for clk...
+[06/25 12:03:56     32s]     clock_tree clk contains 384 sinks and 0 clock gates.
+[06/25 12:03:56     32s]   Extracting original clock gating for clk done.
+[06/25 12:03:56     32s]   The skew group clk/output_constraint was created. It contains 384 sinks and 1 sources.
+[06/25 12:03:56     32s] Restoring CCOpt config done.
+[06/25 12:03:56     32s] 
+[06/25 12:03:56     32s] TimeStamp Deleting Cell Server Begin ...
+[06/25 12:03:56     32s] 
+[06/25 12:03:56     32s] TimeStamp Deleting Cell Server End ...
+[06/25 12:03:56     32s] 
+[06/25 12:03:56     32s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[06/25 12:03:56     32s] Summary for sequential cells identification: 
+[06/25 12:03:56     32s]   Identified SBFF number: 112
+[06/25 12:03:56     32s]   Identified MBFF number: 0
+[06/25 12:03:56     32s]   Identified SB Latch number: 0
+[06/25 12:03:56     32s]   Identified MB Latch number: 0
+[06/25 12:03:56     32s]   Not identified SBFF number: 8
+[06/25 12:03:56     32s]   Not identified MBFF number: 0
+[06/25 12:03:56     32s]   Not identified SB Latch number: 0
+[06/25 12:03:56     32s]   Not identified MB Latch number: 0
+[06/25 12:03:56     32s]   Number of sequential cells which are not FFs: 32
+[06/25 12:03:56     32s] Total number of combinational cells: 317
+[06/25 12:03:56     32s] Total number of sequential cells: 152
+[06/25 12:03:56     32s] Total number of tristate cells: 10
+[06/25 12:03:56     32s] Total number of level shifter cells: 0
+[06/25 12:03:56     32s] Total number of power gating cells: 0
+[06/25 12:03:56     32s] Total number of isolation cells: 0
+[06/25 12:03:56     32s] Total number of power switch cells: 0
+[06/25 12:03:56     32s] Total number of pulse generator cells: 0
+[06/25 12:03:56     32s] Total number of always on buffers: 0
+[06/25 12:03:56     32s] Total number of retention cells: 0
+[06/25 12:03:56     32s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[06/25 12:03:56     32s] Total number of usable buffers: 16
+[06/25 12:03:56     32s] List of unusable buffers:
+[06/25 12:03:56     32s] Total number of unusable buffers: 0
+[06/25 12:03:56     32s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[06/25 12:03:56     32s] Total number of usable inverters: 19
+[06/25 12:03:56     32s] List of unusable inverters:
+[06/25 12:03:56     32s] Total number of unusable inverters: 0
+[06/25 12:03:56     32s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[06/25 12:03:56     32s] Total number of identified usable delay cells: 8
+[06/25 12:03:56     32s] List of identified unusable delay cells:
+[06/25 12:03:56     32s] Total number of identified unusable delay cells: 0
+[06/25 12:03:56     32s] 
+[06/25 12:03:56     32s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[06/25 12:03:56     32s] 
+[06/25 12:03:56     32s] TimeStamp Deleting Cell Server Begin ...
+[06/25 12:03:56     32s] 
+[06/25 12:03:56     32s] TimeStamp Deleting Cell Server End ...
+[06/25 12:03:56     32s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+[06/25 12:03:56     32s] timing_enable_separate_device_slew_effect_sensitivities
+[06/25 12:03:56     32s] #% End load design ... (date=06/25 12:03:56, total cpu=0:00:03.1, real=0:00:04.0, peak res=1380.1M, current mem=1361.7M)
+[06/25 12:03:56     32s] 
+[06/25 12:03:56     32s] *** Summary of all messages that are not suppressed in this session:
+[06/25 12:03:56     32s] Severity  ID               Count  Summary                                  
+[06/25 12:03:56     32s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[06/25 12:03:56     32s] WARNING   IMPLF-105            2  The layer '%s' specified in SAMENET spac...
+[06/25 12:03:56     32s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[06/25 12:03:56     32s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[06/25 12:03:56     32s] WARNING   IMPVL-159          958  Pin '%s' of cell '%s' is defined in LEF ...
+[06/25 12:03:56     32s] WARNING   IMPOPT-3602          1  The specified path group name %s is not ...
+[06/25 12:03:56     32s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[06/25 12:03:56     32s] WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+[06/25 12:03:56     32s] *** Message Summary: 969 warning(s), 0 error(s)
+[06/25 12:03:56     32s] 
+[06/25 12:03:56     32s] <CMD> setDrawView fplan
+[06/25 12:03:56     32s] <CMD> encMessage warning 1
+[06/25 12:03:56     32s] <CMD> encMessage debug 0
+[06/25 12:04:02     32s] <CMD> setDrawView place
+[06/25 12:04:21     33s] <CMD> setNanoRouteMode -quiet -routeWithTimingDriven 1
+[06/25 12:04:21     33s] <CMD> setNanoRouteMode -quiet -routeWithSiDriven 1
+[06/25 12:04:21     33s] <CMD> setNanoRouteMode -quiet -routeWithTimingDriven true
+[06/25 12:04:21     33s] <CMD> setNanoRouteMode -quiet -routeWithSiDriven true
+[06/25 12:04:21     33s] <CMD> routeDesign -globalDetail
+[06/25 12:04:21     33s] ### Time Record (routeDesign) is installed.
+[06/25 12:04:21     33s] #routeDesign: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1459.76 (MB), peak = 1468.62 (MB)
+[06/25 12:04:21     33s] AAE_INFO: Pre Route call back at the beginning of routeDesign
+[06/25 12:04:21     33s] #**INFO: setDesignMode -flowEffort standard
+[06/25 12:04:21     33s] #**INFO: setDesignMode -powerEffort none
+[06/25 12:04:21     33s] #WARNING (NRIG-96) Selected single pass global detail route "-globalDetail". Clock eco and post optimizations will not be run. See "man NRIG-96" for more details.
+[06/25 12:04:21     33s] **INFO: User settings:
+[06/25 12:04:21     33s] setNanoRouteMode -drouteAntennaFactor                           1
+[06/25 12:04:21     33s] setNanoRouteMode -drouteEndIteration                            1
+[06/25 12:04:21     33s] setNanoRouteMode -droutePostRouteSpreadWire                     1
+[06/25 12:04:21     33s] setNanoRouteMode -droutePostRouteWidenWireRule                  LEFDefaultRouteSpec_gpdk090
+[06/25 12:04:21     33s] setNanoRouteMode -drouteStartIteration                          0
+[06/25 12:04:21     33s] setNanoRouteMode -drouteUseLefPinTaperRule                      true
+[06/25 12:04:21     33s] setNanoRouteMode -extractRcModelFile                            /home/vlsi02/day20/memory/Physical_Design/memory_inno.enc.dat/libs/misc/rc_model.bin
+[06/25 12:04:21     33s] setNanoRouteMode -extractThirdPartyCompatible                   false
+[06/25 12:04:21     33s] setNanoRouteMode -grouteExpTdStdDelay                           36
+[06/25 12:04:21     33s] setNanoRouteMode -grouteExpTdUseTifTimingEngineForImportDesign  false
+[06/25 12:04:21     33s] setNanoRouteMode -routeBottomRoutingLayer                       1
+[06/25 12:04:21     33s] setNanoRouteMode -routeTopRoutingLayer                          9
+[06/25 12:04:21     33s] setNanoRouteMode -routeWithSiDriven                             true
+[06/25 12:04:21     33s] setNanoRouteMode -routeWithSiPostRouteFix                       false
+[06/25 12:04:21     33s] setNanoRouteMode -routeWithTimingDriven                         true
+[06/25 12:04:21     33s] setNanoRouteMode -timingEngine                                  {}
+[06/25 12:04:21     33s] setExtractRCMode -coupled                                       true
+[06/25 12:04:21     33s] setExtractRCMode -coupling_c_th                                 3
+[06/25 12:04:21     33s] setExtractRCMode -engine                                        postRoute
+[06/25 12:04:21     33s] setExtractRCMode -minNetTermNrToBeInMem                         50
+[06/25 12:04:21     33s] setExtractRCMode -relative_c_th                                 0.03
+[06/25 12:04:21     33s] setExtractRCMode -total_c_th                                    5
+[06/25 12:04:21     33s] setDelayCalMode -enable_high_fanout                             true
+[06/25 12:04:21     33s] setDelayCalMode -engine                                         aae
+[06/25 12:04:21     33s] setDelayCalMode -ignoreNetLoad                                  false
+[06/25 12:04:21     33s] setDelayCalMode -SIAware                                        true
+[06/25 12:04:21     33s] setDelayCalMode -socv_accuracy_mode                             low
+[06/25 12:04:21     33s] setSIMode -separate_delta_delay_on_data                         true
+[06/25 12:04:21     33s] 
+[06/25 12:04:21     33s] #**INFO: multi-cut via swapping will not be performed after routing.
+[06/25 12:04:21     33s] #**INFO: All auto set options tuned by routeDesign will be restored to their original settings on command completion.
+[06/25 12:04:22     33s] OPERPROF: Starting checkPlace at level 1, MEM:1637.6M, EPOCH TIME: 1782369262.000439
+[06/25 12:04:22     33s] # Init pin-track-align, new floorplan.
+[06/25 12:04:22     33s] Processing tracks to init pin-track alignment.
+[06/25 12:04:22     33s] z: 2, totalTracks: 1
+[06/25 12:04:22     33s] z: 4, totalTracks: 1
+[06/25 12:04:22     33s] z: 6, totalTracks: 1
+[06/25 12:04:22     33s] z: 8, totalTracks: 1
+[06/25 12:04:22     33s] #spOpts: hrOri=1 hrSnap=1 rpCkHalo=4 
+[06/25 12:04:22     33s] All LLGs are deleted
+[06/25 12:04:22     33s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[06/25 12:04:22     33s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[06/25 12:04:22     33s] OPERPROF:   Starting spSiteCleanup(true) at level 2, MEM:1640.6M, EPOCH TIME: 1782369262.055601
+[06/25 12:04:22     33s] OPERPROF:   Finished spSiteCleanup(true) at level 2, CPU:0.000, REAL:0.000, MEM:1640.6M, EPOCH TIME: 1782369262.055859
+[06/25 12:04:22     33s] # Building memory llgBox search-tree.
+[06/25 12:04:22     33s] OPERPROF:   Starting spInitSiteArr at level 2, MEM:1640.6M, EPOCH TIME: 1782369262.055936
+[06/25 12:04:22     33s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[06/25 12:04:22     33s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[06/25 12:04:22     33s] OPERPROF:     Starting spiInitFpSiteArr at level 3, MEM:1640.6M, EPOCH TIME: 1782369262.056126
+[06/25 12:04:22     33s] Max number of tech site patterns supported in site array is 256.
+[06/25 12:04:22     33s] Core basic site is gsclib090site
+[06/25 12:04:22     33s] OPERPROF:       Starting spiCheckSiteIfFastDPInitAvailable at level 4, MEM:1640.6M, EPOCH TIME: 1782369262.056228
+[06/25 12:04:22     33s] After signature check, allow fast init is false, keep pre-filter is false.
+[06/25 12:04:22     33s] After signature check and other controls, allow fast init is false, keep pre-filter is false.
+[06/25 12:04:22     33s] OPERPROF:       Finished spiCheckSiteIfFastDPInitAvailable at level 4, CPU:0.000, REAL:0.000, MEM:1640.6M, EPOCH TIME: 1782369262.056387
+[06/25 12:04:22     33s] Use non-trimmed site array because memory saving is not enough.
+[06/25 12:04:22     33s] SiteArray: non-trimmed site array dimensions = 45 x 413
+[06/25 12:04:22     33s] SiteArray: use 118,784 bytes
+[06/25 12:04:22     33s] SiteArray: current memory after site array memory allocation 1640.7M
+[06/25 12:04:22     33s] SiteArray: FP blocked sites are writable
+[06/25 12:04:22     33s] SiteArray: number of non floorplan blocked sites for llg default is 18585
+[06/25 12:04:22     33s] Atter site array init, number of instance map data is 0.
+[06/25 12:04:22     33s] OPERPROF:     Finished spiInitFpSiteArr at level 3, CPU:0.001, REAL:0.001, MEM:1640.7M, EPOCH TIME: 1782369262.057036
+[06/25 12:04:22     33s] 
+[06/25 12:04:22     33s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[06/25 12:04:22     33s] OPERPROF:   Finished spInitSiteArr at level 2, CPU:0.001, REAL:0.001, MEM:1640.7M, EPOCH TIME: 1782369262.057214
+[06/25 12:04:22     33s] Begin checking placement ... (start mem=1637.6M, init mem=1640.7M)
+[06/25 12:04:22     33s] Begin checking exclusive groups violation ...
+[06/25 12:04:22     33s] There are 0 groups to check, max #box is 0, total #box is 0
+[06/25 12:04:22     33s] Finished checking exclusive groups violations. Found 0 Vio.
+[06/25 12:04:22     33s] 
+[06/25 12:04:22     33s] Running CheckPlace using 1 thread in normal mode...
+[06/25 12:04:22     33s] 
+[06/25 12:04:22     33s] ...checkPlace normal is done!
+[06/25 12:04:22     33s] OPERPROF:   Starting checkPlace/Vio-Check at level 2, MEM:1640.7M, EPOCH TIME: 1782369262.063080
+[06/25 12:04:22     33s] OPERPROF:   Finished checkPlace/Vio-Check at level 2, CPU:0.000, REAL:0.000, MEM:1640.7M, EPOCH TIME: 1782369262.063493
+[06/25 12:04:22     33s] *info: Placed = 827            (Fixed = 90)
+[06/25 12:04:22     33s] *info: Unplaced = 0           
+[06/25 12:04:22     33s] Placement Density:70.83%(9915/13999)
+[06/25 12:04:22     33s] Placement Density (including fixed std cells):70.97%(9984/14067)
+[06/25 12:04:22     33s] All LLGs are deleted
+[06/25 12:04:22     33s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:827).
+[06/25 12:04:22     33s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[06/25 12:04:22     33s] OPERPROF:   Starting spSiteCleanup(true) at level 2, MEM:1640.7M, EPOCH TIME: 1782369262.063886
+[06/25 12:04:22     33s] OPERPROF:   Finished spSiteCleanup(true) at level 2, CPU:0.000, REAL:0.000, MEM:1640.7M, EPOCH TIME: 1782369262.064098
+[06/25 12:04:22     33s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[06/25 12:04:22     33s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[06/25 12:04:22     33s] Finished checkPlace (total: cpu=0:00:00.1, real=0:00:01.0; vio checks: cpu=0:00:00.0, real=0:00:00.0; mem=1640.7M)
+[06/25 12:04:22     33s] OPERPROF: Finished checkPlace at level 1, CPU:0.064, REAL:0.064, MEM:1640.7M, EPOCH TIME: 1782369262.064851
+[06/25 12:04:22     33s] #WARNING (NRIG-87) Timing file "" not found, resetting timing engine to default for this session.
+[06/25 12:04:22     33s] 
+[06/25 12:04:22     33s] changeUseClockNetStatus Option :  -noFixedNetWires 
+[06/25 12:04:22     33s] *** Changed status on (0) nets in Clock.
+[06/25 12:04:22     33s] *** End changeUseClockNetStatus (cpu=0:00:00.0, real=0:00:00.0, mem=1640.7M) ***
+[06/25 12:04:22     33s] 
+[06/25 12:04:22     33s] globalDetailRoute
+[06/25 12:04:22     33s] 
+[06/25 12:04:22     33s] #Start globalDetailRoute on Thu Jun 25 12:04:22 2026
+[06/25 12:04:22     33s] #
+[06/25 12:04:22     33s] ### Time Record (globalDetailRoute) is installed.
+[06/25 12:04:22     33s] ### Time Record (Pre Callback) is installed.
+[06/25 12:04:22     33s] ### Time Record (Pre Callback) is uninstalled.
+[06/25 12:04:22     33s] ### Time Record (DB Import) is installed.
+[06/25 12:04:22     33s] ### Time Record (Timing Data Generation) is installed.
+[06/25 12:04:22     33s] #Warning: design is detail-routed. Trial route is skipped!
+[06/25 12:04:22     33s] ### Time Record (Timing Data Generation) is uninstalled.
+[06/25 12:04:22     33s] #create default rule from bind_ndr_rule rule=0x7fbb75b47450 0x7fbb5fa1eff0
+[06/25 12:04:22     34s] 
+[06/25 12:04:22     34s] Trim Metal Layers:
+[06/25 12:04:22     34s] LayerId::1 widthSet size::4
+[06/25 12:04:22     34s] LayerId::2 widthSet size::4
+[06/25 12:04:22     34s] LayerId::3 widthSet size::4
+[06/25 12:04:22     34s] LayerId::4 widthSet size::4
+[06/25 12:04:22     34s] LayerId::5 widthSet size::4
+[06/25 12:04:22     34s] LayerId::6 widthSet size::4
+[06/25 12:04:22     34s] LayerId::7 widthSet size::4
+[06/25 12:04:22     34s] LayerId::8 widthSet size::4
+[06/25 12:04:22     34s] LayerId::9 widthSet size::3
+[06/25 12:04:22     34s] eee: pegSigSF::1.070000
+[06/25 12:04:22     34s] Initializing multi-corner capacitance tables ... 
+[06/25 12:04:22     34s] Initializing multi-corner resistance tables ...
+[06/25 12:04:22     34s] eee: l::1 avDens::0.098907 usedTrk::267.048275 availTrk::2700.000000 sigTrk::267.048275
+[06/25 12:04:22     34s] eee: l::2 avDens::0.163121 usedTrk::469.787048 availTrk::2880.000000 sigTrk::469.787048
+[06/25 12:04:22     34s] eee: l::3 avDens::0.120605 usedTrk::325.634596 availTrk::2700.000000 sigTrk::325.634596
+[06/25 12:04:22     34s] eee: l::4 avDens::0.033638 usedTrk::78.712395 availTrk::2340.000000 sigTrk::78.712395
+[06/25 12:04:22     34s] eee: l::5 avDens::0.005257 usedTrk::2.365805 availTrk::450.000000 sigTrk::2.365805
+[06/25 12:04:22     34s] eee: l::6 avDens::0.003086 usedTrk::0.277778 availTrk::90.000000 sigTrk::0.277778
+[06/25 12:04:22     34s] eee: l::7 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[06/25 12:04:22     34s] eee: l::8 avDens::0.138751 usedTrk::62.437912 availTrk::450.000000 sigTrk::62.437912
+[06/25 12:04:22     34s] eee: l::9 avDens::0.056224 usedTrk::20.240651 availTrk::360.000000 sigTrk::20.240651
+[06/25 12:04:22     34s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.230493 uaWl=1.000000 uaWlH=0.088678 aWlH=0.000000 lMod=0 pMax=0.809600 pMod=83 wcR=0.700000 newSi=0.001600 wHLS=1.750000 siPrev=0 viaL=0.000000
+[06/25 12:04:22     34s] ### Net info: total nets: 792
+[06/25 12:04:22     34s] ### Net info: dirty nets: 0
+[06/25 12:04:22     34s] ### Net info: marked as disconnected nets: 0
+[06/25 12:04:22     34s] #Invoke dbWirePreImport deleteTR=1 convert_unrouted=0 selected_only=0 (nr_selected_net=0)
+[06/25 12:04:22     34s] #num needed restored net=0
+[06/25 12:04:22     34s] #need_extraction net=0 (total=792)
+[06/25 12:04:22     34s] ### Net info: fully routed nets: 790
+[06/25 12:04:22     34s] ### Net info: trivial (< 2 pins) nets: 2
+[06/25 12:04:22     34s] ### Net info: unrouted nets: 0
+[06/25 12:04:22     34s] ### Net info: re-extraction nets: 0
+[06/25 12:04:22     34s] ### Net info: ignored nets: 0
+[06/25 12:04:22     34s] ### Net info: skip routing nets: 0
+[06/25 12:04:22     34s] ### import design signature (2): route=727435107 fixed_route=1609886227 flt_obj=0 vio=1905142130 swire=282492057 shield_wire=1 net_attr=1969579875 dirty_area=0 del_dirty_area=0 cell=1348131939 placement=1463145946 pin_access=1 inst_pattern=1
+[06/25 12:04:22     34s] ### Time Record (DB Import) is uninstalled.
+[06/25 12:04:22     34s] #NanoRoute Version 21.15-s110_1 NR220912-2004/21_15-UB
+[06/25 12:04:22     34s] #RTESIG:78da95934d4fc3300c8639f32bacc26148d0c4e99a2657049c10a0f171adb236eb22da04
+[06/25 12:04:22     34s] #       3529d2fe3d112024d0682047e7b1fdfa957d74fc74b9828c618ee59947a435c2cd8a312a
+[06/25 12:04:22     34s] #       919d314a9784611dbf1ecfb3c3a3e3dbbb072c38604edf1f2c36bd53e11426af47f03a04
+[06/25 12:04:22     34s] #       63bb930f8e15021016c606dde9713f22056c54ef352cd6cef5a7d0eeac1a4c03addea8a9
+[06/25 12:04:22     34s] #       0f3ff0652981ce57ac28830c3358f830c6e82f8c80ecfaf2eae2a3c9ca4d41dfbfe8a6ee
+[06/25 12:04:22     34s] #       5eda672a6922bb28218cd397e43d88ac6203b2758326afbd37949156ed1825831edcb823
+[06/25 12:04:22     34s] #       77db9d378deaeb0bed4d673fc3b5b1d6e5da3679ab02e9cdda93c1f8868c4d3db856f7f9
+[06/25 12:04:22     34s] #       dad8796548e3f0dfecdc072113dff4cf5b8eb82cfe8597f43f78c92514fc0fcb84a5e429
+[06/25 12:04:22     34s] #       db9157657afe4af0d45a622511b2ade9b609c38588dbe683b2ad1adbc86a3b0dbf910564
+[06/25 12:04:22     34s] #       d6593d47b1787da92119720e327156284ac8e6b54786a77b099134344272a6d0c11b5b92
+[06/25 12:04:22     34s] #       5bbc
+[06/25 12:04:22     34s] #
+[06/25 12:04:22     34s] ### Time Record (Data Preparation) is installed.
+[06/25 12:04:22     34s] #RTESIG:78da95934d4fc3300c8639f32bacc26148d0c4e99a2657049c10a0f171adb236eb22da04
+[06/25 12:04:22     34s] #       3529d2fe3d112024d0682047e7b15ffb957d74fc74b9828c618ee59947a435c2cd8a312a
+[06/25 12:04:22     34s] #       919d314a9784611dbf1ecfb3c3a3e3dbbb072c38604edf1f2c36bd53e11426af47f03a04
+[06/25 12:04:22     34s] #       63bb930f8e15021016c606dde9713f22056c54ef352cd6cef5a7d0eeac1a4c03addea8a9
+[06/25 12:04:22     34s] #       0f3ff0652981ce57ac28830c3358f830c6e82f8c80ecfaf2eae24364e5a6a0ef5f745377
+[06/25 12:04:22     34s] #       2fed339534915d9410c6e9abe53d88aca200d9ba4193d7de1bca48ab768c92410f6edc91
+[06/25 12:04:22     34s] #       bbedce9b46f5f585f6a6b39fe1da58eb726d9bbc5581f466edc9607c43c6a61e5cabfb7c
+[06/25 12:04:22     34s] #       6dec7c6748e3f0dfecdc072113dffa9fb71c7159fc0b2fe97ff0924b28f81f96094bc953
+[06/25 12:04:22     34s] #       b623afcaf4fc95e0a9b5c44a22645bd36d13860b11b7cd07655b35b691d5761a7e230bc8
+[06/25 12:04:22     34s] #       acb37a9692ac84ec7d82796116cf34e50643ce4126ee0f45144c69099ed61222e97c84e4
+[06/25 12:04:22     34s] #       4ca1833724886871
+[06/25 12:04:22     34s] #
+[06/25 12:04:22     34s] ### Time Record (Data Preparation) is uninstalled.
+[06/25 12:04:22     34s] ### Time Record (Global Routing) is installed.
+[06/25 12:04:22     34s] ### Time Record (Global Routing) is uninstalled.
+[06/25 12:04:22     34s] #Total number of trivial nets (e.g. < 2 pins) = 2 (skipped).
+[06/25 12:04:22     34s] #Total number of routable nets = 790.
+[06/25 12:04:22     34s] #Total number of nets in the design = 792.
+[06/25 12:04:22     34s] #790 routable nets have routed wires.
+[06/25 12:04:22     34s] #No nets have been global routed.
+[06/25 12:04:22     34s] ### Time Record (Data Preparation) is installed.
+[06/25 12:04:22     34s] #Start routing data preparation on Thu Jun 25 12:04:22 2026
+[06/25 12:04:22     34s] #
+[06/25 12:04:22     34s] #Minimum voltage of a net in the design = 0.000.
+[06/25 12:04:22     34s] #Maximum voltage of a net in the design = 1.100.
+[06/25 12:04:22     34s] #Voltage range [0.000 - 1.100] has 790 nets.
+[06/25 12:04:22     34s] #Voltage range [0.900 - 1.100] has 1 net.
+[06/25 12:04:22     34s] #Voltage range [0.000 - 0.000] has 1 net.
+[06/25 12:04:22     34s] #Build and mark too close pins for the same net.
+[06/25 12:04:22     34s] ### Time Record (Cell Pin Access) is installed.
+[06/25 12:04:22     34s] #Rebuild pin access data for design.
+[06/25 12:04:22     34s] #WARNING (NRDB-1028) Some option affecting pin access calculation is set by the user. Pin access is to be recalculated. This incurs runtime.
+[06/25 12:04:22     34s] #Initial pin access analysis.
+[06/25 12:04:23     35s] #Detail pin access analysis.
+[06/25 12:04:23     35s] ### Time Record (Cell Pin Access) is uninstalled.
+[06/25 12:04:23     35s] # Metal1       H   Track-Pitch = 0.29000    Line-2-Via Pitch = 0.25500
+[06/25 12:04:23     35s] # Metal2       V   Track-Pitch = 0.29000    Line-2-Via Pitch = 0.28500
+[06/25 12:04:23     35s] # Metal3       H   Track-Pitch = 0.29000    Line-2-Via Pitch = 0.28500
+[06/25 12:04:23     35s] # Metal4       V   Track-Pitch = 0.29000    Line-2-Via Pitch = 0.28500
+[06/25 12:04:23     35s] # Metal5       H   Track-Pitch = 0.29000    Line-2-Via Pitch = 0.28500
+[06/25 12:04:23     35s] # Metal6       V   Track-Pitch = 0.29000    Line-2-Via Pitch = 0.28500
+[06/25 12:04:23     35s] # Metal7       H   Track-Pitch = 0.29000    Line-2-Via Pitch = 0.28500
+[06/25 12:04:23     35s] # Metal8       V   Track-Pitch = 0.87000    Line-2-Via Pitch = 0.85000
+[06/25 12:04:23     35s] # Metal9       H   Track-Pitch = 0.87000    Line-2-Via Pitch = 0.85000
+[06/25 12:04:23     35s] #cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1502.43 (MB), peak = 1535.85 (MB)
+[06/25 12:04:23     35s] #Regenerating Ggrids automatically.
+[06/25 12:04:23     35s] #Auto generating G-grids with size=15 tracks, using layer Metal3's pitch = 0.29000.
+[06/25 12:04:23     35s] #Using automatically generated G-grids.
+[06/25 12:04:23     35s] #(check_and_prepare_match_target_file) no match_target_file in constraint. quit
+[06/25 12:04:23     35s] #Done routing data preparation.
+[06/25 12:04:23     35s] #cpu time = 00:00:02, elapsed time = 00:00:02, memory = 1514.43 (MB), peak = 1535.85 (MB)
+[06/25 12:04:23     35s] #
+[06/25 12:04:23     35s] #Finished routing data preparation on Thu Jun 25 12:04:23 2026
+[06/25 12:04:23     35s] #
+[06/25 12:04:23     35s] #Cpu time = 00:00:02
+[06/25 12:04:23     35s] #Elapsed time = 00:00:02
+[06/25 12:04:23     35s] #Increased memory = 20.11 (MB)
+[06/25 12:04:23     35s] #Total memory = 1514.43 (MB)
+[06/25 12:04:23     35s] #Peak memory = 1535.85 (MB)
+[06/25 12:04:23     35s] #
+[06/25 12:04:23     35s] ### Time Record (Data Preparation) is uninstalled.
+[06/25 12:04:23     35s] ### Time Record (Global Routing) is installed.
+[06/25 12:04:23     35s] #
+[06/25 12:04:23     35s] #Start global routing on Thu Jun 25 12:04:23 2026
+[06/25 12:04:23     35s] #
+[06/25 12:04:23     35s] #
+[06/25 12:04:23     35s] #Start global routing initialization on Thu Jun 25 12:04:23 2026
+[06/25 12:04:23     35s] #
+[06/25 12:04:23     35s] #WARNING (NRGR-22) Design is already detail routed.
+[06/25 12:04:23     35s] ### Time Record (Global Routing) is uninstalled.
+[06/25 12:04:23     35s] ### Time Record (Data Preparation) is installed.
+[06/25 12:04:23     35s] ### Time Record (Data Preparation) is uninstalled.
+[06/25 12:04:23     35s] ### track-assign external-init starts on Thu Jun 25 12:04:23 2026 with memory = 1514.43 (MB), peak = 1535.85 (MB)
+[06/25 12:04:23     35s] ### Time Record (Track Assignment) is installed.
+[06/25 12:04:23     35s] ### Time Record (Track Assignment) is uninstalled.
+[06/25 12:04:23     35s] ### track-assign external-init cpu:00:00:00, real:00:00:00, mem:1.5 GB, peak:1.5 GB
+[06/25 12:04:23     35s] #Routing data preparation, pin analysis, global routing and track assignment statistics:
+[06/25 12:04:23     35s] #Cpu time = 00:00:02
+[06/25 12:04:23     35s] #Elapsed time = 00:00:02
+[06/25 12:04:23     35s] #Increased memory = 20.11 (MB)
+[06/25 12:04:23     35s] #Total memory = 1514.43 (MB)
+[06/25 12:04:23     35s] #Peak memory = 1535.85 (MB)
+[06/25 12:04:23     35s] ### Time Record (Detail Routing) is installed.
+[06/25 12:04:23     35s] #Start reading timing information from file .timing_file_1282481.tif.gz ...
+[06/25 12:04:23     35s] #WARNING (NRCM-25) File .timing_file_1282481.tif.gz does not exist.
+[06/25 12:04:23     35s] #WARNING (NRDB-187) Cannot open file .timing_file_1282481.tif.gz.
+[06/25 12:04:23     35s] #WARNING (NRDB-121) No slack were found on nets, SI driven not effective.
+[06/25 12:04:23     35s] ### drc_pitch = 9000 ( 4.50000 um) drc_range = 7000 ( 3.50000 um) route_pitch = 4800 ( 2.40000 um) patch_pitch = 10080 ( 5.04000 um) top_route_layer = 9 top_pin_layer = 9
+[06/25 12:04:23     35s] #
+[06/25 12:04:23     35s] #Start Detail Routing..
+[06/25 12:04:23     35s] #start initial detail routing ...
+[06/25 12:04:23     35s] ### Design has 0 dirty nets, has valid drcs
+[06/25 12:04:23     35s] ### Routing stats:
+[06/25 12:04:23     35s] #   number of violations = 0
+[06/25 12:04:23     35s] #cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1515.05 (MB), peak = 1535.85 (MB)
+[06/25 12:04:23     35s] #Complete Detail Routing.
+[06/25 12:04:23     35s] #Total wire length = 22892 um.
+[06/25 12:04:23     35s] #Total half perimeter of net bounding box = 12613 um.
+[06/25 12:04:23     35s] #Total wire length on LAYER Metal1 = 725 um.
+[06/25 12:04:23     35s] #Total wire length on LAYER Metal2 = 11917 um.
+[06/25 12:04:23     35s] #Total wire length on LAYER Metal3 = 8197 um.
+[06/25 12:04:23     35s] #Total wire length on LAYER Metal4 = 1986 um.
+[06/25 12:04:23     35s] #Total wire length on LAYER Metal5 = 60 um.
+[06/25 12:04:23     35s] #Total wire length on LAYER Metal6 = 7 um.
+[06/25 12:04:23     35s] #Total wire length on LAYER Metal7 = 0 um.
+[06/25 12:04:23     35s] #Total wire length on LAYER Metal8 = 0 um.
+[06/25 12:04:23     35s] #Total wire length on LAYER Metal9 = 0 um.
+[06/25 12:04:23     35s] #Total number of vias = 5575
+[06/25 12:04:23     35s] #Up-Via Summary (total 5575):
+[06/25 12:04:23     35s] #           
+[06/25 12:04:23     35s] #-----------------------
+[06/25 12:04:23     35s] # Metal1           3127
+[06/25 12:04:23     35s] # Metal2           2182
+[06/25 12:04:23     35s] # Metal3            259
+[06/25 12:04:23     35s] # Metal4              6
+[06/25 12:04:23     35s] # Metal5              1
+[06/25 12:04:23     35s] #-----------------------
+[06/25 12:04:23     35s] #                  5575 
+[06/25 12:04:23     35s] #
+[06/25 12:04:23     35s] #Total number of DRC violations = 0
+[06/25 12:04:23     35s] ### Time Record (Detail Routing) is uninstalled.
+[06/25 12:04:23     35s] #Cpu time = 00:00:00
+[06/25 12:04:23     35s] #Elapsed time = 00:00:00
+[06/25 12:04:23     35s] #Increased memory = 0.62 (MB)
+[06/25 12:04:23     35s] #Total memory = 1515.05 (MB)
+[06/25 12:04:23     35s] #Peak memory = 1535.85 (MB)
+[06/25 12:04:23     35s] ### Time Record (Post Route Wire Spreading) is installed.
+[06/25 12:04:23     35s] ### drc_pitch = 9000 ( 4.50000 um) drc_range = 7000 ( 3.50000 um) route_pitch = 4800 ( 2.40000 um) patch_pitch = 10080 ( 5.04000 um) top_route_layer = 9 top_pin_layer = 9
+[06/25 12:04:23     35s] #
+[06/25 12:04:23     35s] #Start Post Route wire spreading..
+[06/25 12:04:23     35s] ### drc_pitch = 9000 ( 4.50000 um) drc_range = 7000 ( 3.50000 um) route_pitch = 4800 ( 2.40000 um) patch_pitch = 10080 ( 5.04000 um) top_route_layer = 9 top_pin_layer = 9
+[06/25 12:04:23     35s] #
+[06/25 12:04:23     35s] #Start DRC checking..
+[06/25 12:04:24     36s] #   number of violations = 0
+[06/25 12:04:24     36s] #cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1527.74 (MB), peak = 1554.84 (MB)
+[06/25 12:04:24     36s] #CELL_VIEW memory,init has no DRC violation.
+[06/25 12:04:24     36s] #Total number of DRC violations = 0
+[06/25 12:04:24     36s] #Total number of process antenna violations = 0
+[06/25 12:04:24     36s] #Total number of net violated process antenna rule = 0
+[06/25 12:04:24     36s] #
+[06/25 12:04:24     36s] #Start data preparation for wire spreading...
+[06/25 12:04:24     36s] #
+[06/25 12:04:24     36s] #Data preparation is done on Thu Jun 25 12:04:24 2026
+[06/25 12:04:24     36s] #
+[06/25 12:04:24     36s] ### track-assign engine-init starts on Thu Jun 25 12:04:24 2026 with memory = 1527.74 (MB), peak = 1554.84 (MB)
+[06/25 12:04:24     36s] ### track-assign engine-init cpu:00:00:00, real:00:00:00, mem:1.5 GB, peak:1.5 GB
+[06/25 12:04:24     36s] #
+[06/25 12:04:24     36s] #Start Post Route Wire Spread.
+[06/25 12:04:24     36s] #Done with 19 horizontal wires in 2 hboxes and 32 vertical wires in 2 hboxes.
+[06/25 12:04:24     36s] #Complete Post Route Wire Spread.
+[06/25 12:04:24     36s] #
+[06/25 12:04:24     36s] #Total wire length = 22892 um.
+[06/25 12:04:24     36s] #Total half perimeter of net bounding box = 12613 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal1 = 725 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal2 = 11917 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal3 = 8197 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal4 = 1986 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal5 = 60 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal6 = 7 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal7 = 0 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal8 = 0 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal9 = 0 um.
+[06/25 12:04:24     36s] #Total number of vias = 5575
+[06/25 12:04:24     36s] #Up-Via Summary (total 5575):
+[06/25 12:04:24     36s] #           
+[06/25 12:04:24     36s] #-----------------------
+[06/25 12:04:24     36s] # Metal1           3127
+[06/25 12:04:24     36s] # Metal2           2182
+[06/25 12:04:24     36s] # Metal3            259
+[06/25 12:04:24     36s] # Metal4              6
+[06/25 12:04:24     36s] # Metal5              1
+[06/25 12:04:24     36s] #-----------------------
+[06/25 12:04:24     36s] #                  5575 
+[06/25 12:04:24     36s] #
+[06/25 12:04:24     36s] ### drc_pitch = 9000 ( 4.50000 um) drc_range = 7000 ( 3.50000 um) route_pitch = 4800 ( 2.40000 um) patch_pitch = 10080 ( 5.04000 um) top_route_layer = 9 top_pin_layer = 9
+[06/25 12:04:24     36s] #
+[06/25 12:04:24     36s] #Start DRC checking..
+[06/25 12:04:24     36s] #   number of violations = 0
+[06/25 12:04:24     36s] #cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1528.08 (MB), peak = 1554.84 (MB)
+[06/25 12:04:24     36s] #CELL_VIEW memory,init has no DRC violation.
+[06/25 12:04:24     36s] #Total number of DRC violations = 0
+[06/25 12:04:24     36s] #Total number of process antenna violations = 0
+[06/25 12:04:24     36s] #Total number of net violated process antenna rule = 0
+[06/25 12:04:24     36s] #   number of violations = 0
+[06/25 12:04:24     36s] #cpu time = 00:00:01, elapsed time = 00:00:01, memory = 1527.90 (MB), peak = 1554.84 (MB)
+[06/25 12:04:24     36s] #CELL_VIEW memory,init has no DRC violation.
+[06/25 12:04:24     36s] #Total number of DRC violations = 0
+[06/25 12:04:24     36s] #Total number of process antenna violations = 0
+[06/25 12:04:24     36s] #Total number of net violated process antenna rule = 0
+[06/25 12:04:24     36s] #Post Route wire spread is done.
+[06/25 12:04:24     36s] ### Time Record (Post Route Wire Spreading) is uninstalled.
+[06/25 12:04:24     36s] #Total wire length = 22892 um.
+[06/25 12:04:24     36s] #Total half perimeter of net bounding box = 12613 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal1 = 725 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal2 = 11917 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal3 = 8197 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal4 = 1986 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal5 = 60 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal6 = 7 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal7 = 0 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal8 = 0 um.
+[06/25 12:04:24     36s] #Total wire length on LAYER Metal9 = 0 um.
+[06/25 12:04:24     36s] #Total number of vias = 5575
+[06/25 12:04:24     36s] #Up-Via Summary (total 5575):
+[06/25 12:04:24     36s] #           
+[06/25 12:04:24     36s] #-----------------------
+[06/25 12:04:24     36s] # Metal1           3127
+[06/25 12:04:24     36s] # Metal2           2182
+[06/25 12:04:24     36s] # Metal3            259
+[06/25 12:04:24     36s] # Metal4              6
+[06/25 12:04:24     36s] # Metal5              1
+[06/25 12:04:24     36s] #-----------------------
+[06/25 12:04:24     36s] #                  5575 
+[06/25 12:04:24     36s] #
+[06/25 12:04:24     36s] #detailRoute Statistics:
+[06/25 12:04:24     36s] #Cpu time = 00:00:01
+[06/25 12:04:24     36s] #Elapsed time = 00:00:01
+[06/25 12:04:24     36s] #Increased memory = 13.48 (MB)
+[06/25 12:04:24     36s] #Total memory = 1527.90 (MB)
+[06/25 12:04:24     36s] #Peak memory = 1554.84 (MB)
+[06/25 12:04:24     36s] ### global_detail_route design signature (23): route=2082174924 flt_obj=0 vio=1905142130 shield_wire=1
+[06/25 12:04:24     36s] ### Time Record (DB Export) is installed.
+[06/25 12:04:24     36s] ### export design design signature (24): route=2082174924 fixed_route=1609886227 flt_obj=0 vio=1905142130 swire=282492057 shield_wire=1 net_attr=838453463 dirty_area=0 del_dirty_area=0 cell=1348131939 placement=1463145946 pin_access=1128910878 inst_pattern=1
+[06/25 12:04:24     36s] #	no debugging net set
+[06/25 12:04:24     36s] ### Time Record (DB Export) is uninstalled.
+[06/25 12:04:24     36s] ### Time Record (Post Callback) is installed.
+[06/25 12:04:24     36s] ### Time Record (Post Callback) is uninstalled.
+[06/25 12:04:24     36s] #
+[06/25 12:04:24     36s] #globalDetailRoute statistics:
+[06/25 12:04:24     36s] #Cpu time = 00:00:03
+[06/25 12:04:24     36s] #Elapsed time = 00:00:03
+[06/25 12:04:24     36s] #Increased memory = 65.82 (MB)
+[06/25 12:04:24     36s] #Total memory = 1535.32 (MB)
+[06/25 12:04:24     36s] #Peak memory = 1554.84 (MB)
+[06/25 12:04:24     36s] #Number of warnings = 5
+[06/25 12:04:24     36s] #Total number of warnings = 9
+[06/25 12:04:24     36s] #Number of fails = 0
+[06/25 12:04:24     36s] #Total number of fails = 0
+[06/25 12:04:24     36s] #Complete globalDetailRoute on Thu Jun 25 12:04:24 2026
+[06/25 12:04:24     36s] #
+[06/25 12:04:24     36s] ### Time Record (globalDetailRoute) is uninstalled.
+[06/25 12:04:24     36s] #Default setup view is reset to worst_case.
+[06/25 12:04:24     36s] #Default setup view is reset to worst_case.
+[06/25 12:04:24     36s] AAE_INFO: Post Route call back at the end of routeDesign
+[06/25 12:04:24     36s] #routeDesign: cpu time = 00:00:03, elapsed time = 00:00:03, memory = 1534.42 (MB), peak = 1554.84 (MB)
+[06/25 12:04:24     36s] *** Message Summary: 0 warning(s), 0 error(s)
+[06/25 12:04:24     36s] 
+[06/25 12:04:24     36s] ### Time Record (routeDesign) is uninstalled.
+[06/25 12:04:24     36s] ### 
+[06/25 12:04:24     36s] ###   Scalability Statistics
+[06/25 12:04:24     36s] ### 
+[06/25 12:04:24     36s] ### --------------------------------+----------------+----------------+----------------+
+[06/25 12:04:24     36s] ###   routeDesign                   |        cpu time|    elapsed time|     scalability|
+[06/25 12:04:24     36s] ### --------------------------------+----------------+----------------+----------------+
+[06/25 12:04:24     36s] ###   Pre Callback                  |        00:00:00|        00:00:00|             1.0|
+[06/25 12:04:24     36s] ###   Post Callback                 |        00:00:00|        00:00:00|             1.0|
+[06/25 12:04:24     36s] ###   Timing Data Generation        |        00:00:00|        00:00:00|             1.0|
+[06/25 12:04:24     36s] ###   DB Import                     |        00:00:00|        00:00:00|             1.0|
+[06/25 12:04:24     36s] ###   DB Export                     |        00:00:00|        00:00:00|             1.0|
+[06/25 12:04:24     36s] ###   Cell Pin Access               |        00:00:01|        00:00:01|             1.0|
+[06/25 12:04:24     36s] ###   Data Preparation              |        00:00:01|        00:00:01|             1.0|
+[06/25 12:04:24     36s] ###   Global Routing                |        00:00:00|        00:00:00|             1.0|
+[06/25 12:04:24     36s] ###   Track Assignment              |        00:00:00|        00:00:00|             1.0|
+[06/25 12:04:24     36s] ###   Detail Routing                |        00:00:00|        00:00:00|             1.0|
+[06/25 12:04:24     36s] ###   Post Route Wire Spreading     |        00:00:01|        00:00:01|             1.0|
+[06/25 12:04:24     36s] ###   Entire Command                |        00:00:03|        00:00:03|             1.0|
+[06/25 12:04:24     36s] ### --------------------------------+----------------+----------------+----------------+
+[06/25 12:04:24     36s] ### 
+[06/25 12:04:54     40s] <CMD> saveDesign memory_route.enc
+[06/25 12:04:54     40s] #% Begin save design ... (date=06/25 12:04:54, mem=1538.7M)
+[06/25 12:04:54     40s] % Begin Save ccopt configuration ... (date=06/25 12:04:54, mem=1538.7M)
+[06/25 12:04:54     40s] % End Save ccopt configuration ... (date=06/25 12:04:54, total cpu=0:00:00.0, real=0:00:00.0, peak res=1539.6M, current mem=1539.6M)
+[06/25 12:04:54     40s] % Begin Save netlist data ... (date=06/25 12:04:54, mem=1560.3M)
+[06/25 12:04:54     40s] Writing Binary DB to memory_route.enc.dat/memory.v.bin in single-threaded mode...
+[06/25 12:04:54     40s] % End Save netlist data ... (date=06/25 12:04:54, total cpu=0:00:00.0, real=0:00:00.0, peak res=1566.3M, current mem=1560.4M)
+[06/25 12:04:54     40s] Saving symbol-table file ...
+[06/25 12:04:54     40s] Saving congestion map file memory_route.enc.dat/memory.route.congmap.gz ...
+[06/25 12:04:55     40s] % Begin Save AAE data ... (date=06/25 12:04:55, mem=1560.9M)
+[06/25 12:04:55     40s] Saving AAE Data ...
+[06/25 12:04:55     40s] AAE DB initialization (MEM=1759.7 CPU=0:00:00.0 REAL=0:00:00.0) 
+[06/25 12:04:55     40s] % End Save AAE data ... (date=06/25 12:04:55, total cpu=0:00:00.0, real=0:00:00.0, peak res=1562.0M, current mem=1562.0M)
+[06/25 12:04:55     40s] Saving preference file memory_route.enc.dat/gui.pref.tcl ...
+[06/25 12:04:55     40s] Saving mode setting ...
+[06/25 12:04:55     40s] Saving global file ...
+[06/25 12:04:55     40s] % Begin Save floorplan data ... (date=06/25 12:04:55, mem=1565.0M)
+[06/25 12:04:55     40s] Saving floorplan file ...
+[06/25 12:04:55     40s] Convert 0 swires and 0 svias from compressed groups
+[06/25 12:04:55     40s] % End Save floorplan data ... (date=06/25 12:04:55, total cpu=0:00:00.0, real=0:00:00.0, peak res=1565.7M, current mem=1565.7M)
+[06/25 12:04:55     40s] Saving PG file memory_route.enc.dat/memory.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on Thu Jun 25 12:04:55 2026)
+[06/25 12:04:55     40s] *** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1762.2M) ***
+[06/25 12:04:55     40s] Saving Drc markers ...
+[06/25 12:04:55     40s] ... No Drc file written since there is no markers found.
+[06/25 12:04:55     40s] % Begin Save placement data ... (date=06/25 12:04:55, mem=1565.7M)
+[06/25 12:04:55     40s] ** Saving stdCellPlacement_binary (version# 2) ...
+[06/25 12:04:55     40s] Save Adaptive View Pruning View Names to Binary file
+[06/25 12:04:55     40s] *** Completed savePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1765.2M) ***
+[06/25 12:04:55     40s] % End Save placement data ... (date=06/25 12:04:55, total cpu=0:00:00.0, real=0:00:00.0, peak res=1566.3M, current mem=1566.3M)
+[06/25 12:04:55     40s] % Begin Save routing data ... (date=06/25 12:04:55, mem=1566.3M)
+[06/25 12:04:55     40s] Saving route file ...
+[06/25 12:04:55     40s] *** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1762.2M) ***
+[06/25 12:04:55     40s] % End Save routing data ... (date=06/25 12:04:55, total cpu=0:00:00.0, real=0:00:00.0, peak res=1566.6M, current mem=1566.6M)
+[06/25 12:04:55     40s] Saving property file memory_route.enc.dat/memory.prop
+[06/25 12:04:55     40s] *** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1765.2M) ***
+[06/25 12:04:55     40s] #Saving pin access data to file memory_route.enc.dat/memory.apa ...
+[06/25 12:04:55     40s] #
+[06/25 12:04:55     40s] % Begin Save power constraints data ... (date=06/25 12:04:55, mem=1567.6M)
+[06/25 12:04:55     40s] % End Save power constraints data ... (date=06/25 12:04:55, total cpu=0:00:00.0, real=0:00:00.0, peak res=1567.6M, current mem=1567.6M)
+[06/25 12:04:56     40s] Generated self-contained design memory_route.enc.dat
+[06/25 12:04:56     40s] #% End save design ... (date=06/25 12:04:56, total cpu=0:00:00.5, real=0:00:02.0, peak res=1595.7M, current mem=1570.0M)
+[06/25 12:04:56     40s] *** Message Summary: 0 warning(s), 0 error(s)
+[06/25 12:04:56     40s] 
+[06/25 12:04:56     40s] <CMD> saveDesign memory_route.enc
+[06/25 12:04:56     40s] #% Begin save design ... (date=06/25 12:04:56, mem=1570.0M)
+[06/25 12:04:56     40s] % Begin Save ccopt configuration ... (date=06/25 12:04:56, mem=1570.0M)
+[06/25 12:04:56     40s] % End Save ccopt configuration ... (date=06/25 12:04:56, total cpu=0:00:00.0, real=0:00:00.0, peak res=1570.0M, current mem=1570.0M)
+[06/25 12:04:56     40s] % Begin Save netlist data ... (date=06/25 12:04:56, mem=1570.0M)
+[06/25 12:04:56     40s] Writing Binary DB to memory_route.enc.dat.tmp/memory.v.bin in single-threaded mode...
+[06/25 12:04:56     40s] % End Save netlist data ... (date=06/25 12:04:56, total cpu=0:00:00.0, real=0:00:00.0, peak res=1570.0M, current mem=1570.0M)
+[06/25 12:04:56     40s] Saving symbol-table file ...
+[06/25 12:04:56     40s] Saving congestion map file memory_route.enc.dat.tmp/memory.route.congmap.gz ...
+[06/25 12:04:56     40s] % Begin Save AAE data ... (date=06/25 12:04:56, mem=1570.0M)
+[06/25 12:04:56     40s] Saving AAE Data ...
+[06/25 12:04:56     41s] % End Save AAE data ... (date=06/25 12:04:56, total cpu=0:00:00.0, real=0:00:00.0, peak res=1570.0M, current mem=1570.0M)
+[06/25 12:04:56     41s] Saving preference file memory_route.enc.dat.tmp/gui.pref.tcl ...
+[06/25 12:04:56     41s] Saving mode setting ...
+[06/25 12:04:56     41s] Saving global file ...
+[06/25 12:04:56     41s] % Begin Save floorplan data ... (date=06/25 12:04:56, mem=1570.0M)
+[06/25 12:04:56     41s] Saving floorplan file ...
+[06/25 12:04:56     41s] Convert 0 swires and 0 svias from compressed groups
+[06/25 12:04:56     41s] % End Save floorplan data ... (date=06/25 12:04:56, total cpu=0:00:00.0, real=0:00:00.0, peak res=1570.0M, current mem=1570.0M)
+[06/25 12:04:56     41s] Saving PG file memory_route.enc.dat.tmp/memory.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on Thu Jun 25 12:04:56 2026)
+[06/25 12:04:57     41s] *** Completed savePGFile (cpu=0:00:00.0 real=0:00:01.0 mem=1805.1M) ***
+[06/25 12:04:57     41s] Saving Drc markers ...
+[06/25 12:04:57     41s] ... No Drc file written since there is no markers found.
+[06/25 12:04:57     41s] % Begin Save placement data ... (date=06/25 12:04:57, mem=1570.0M)
+[06/25 12:04:57     41s] ** Saving stdCellPlacement_binary (version# 2) ...
+[06/25 12:04:57     41s] Save Adaptive View Pruning View Names to Binary file
+[06/25 12:04:57     41s] *** Completed savePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1808.1M) ***
+[06/25 12:04:57     41s] % End Save placement data ... (date=06/25 12:04:57, total cpu=0:00:00.0, real=0:00:00.0, peak res=1570.0M, current mem=1570.0M)
+[06/25 12:04:57     41s] % Begin Save routing data ... (date=06/25 12:04:57, mem=1570.0M)
+[06/25 12:04:57     41s] Saving route file ...
+[06/25 12:04:57     41s] *** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1805.1M) ***
+[06/25 12:04:57     41s] % End Save routing data ... (date=06/25 12:04:57, total cpu=0:00:00.0, real=0:00:00.0, peak res=1570.0M, current mem=1570.0M)
+[06/25 12:04:57     41s] Saving property file memory_route.enc.dat.tmp/memory.prop
+[06/25 12:04:57     41s] *** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1808.1M) ***
+[06/25 12:04:57     41s] #Saving pin access data to file memory_route.enc.dat.tmp/memory.apa ...
+[06/25 12:04:57     41s] #
+[06/25 12:04:57     41s] % Begin Save power constraints data ... (date=06/25 12:04:57, mem=1570.0M)
+[06/25 12:04:57     41s] % End Save power constraints data ... (date=06/25 12:04:57, total cpu=0:00:00.0, real=0:00:00.0, peak res=1570.0M, current mem=1570.0M)
+[06/25 12:04:57     41s] Generated self-contained design memory_route.enc.dat.tmp
+[06/25 12:04:57     41s] #% End save design ... (date=06/25 12:04:57, total cpu=0:00:00.5, real=0:00:01.0, peak res=1600.7M, current mem=1570.4M)
+[06/25 12:04:57     41s] *** Message Summary: 0 warning(s), 0 error(s)
+[06/25 12:04:57     41s] 
+[06/25 12:05:25     44s] <CMD> streamOut memory.gds -libName DesignLib -units 2000 -mode ALL
+[06/25 12:05:25     44s] Parse flat map file...
+[06/25 12:05:25     44s] Writing GDSII file ...
+[06/25 12:05:25     44s] 	****** db unit per micron = 2000 ******
+[06/25 12:05:25     44s] 	****** output gds2 file unit per micron = 2000 ******
+[06/25 12:05:25     44s] 	****** unit scaling factor = 1 ******
+[06/25 12:05:25     44s] Output for instance
+[06/25 12:05:25     44s] Output for bump
+[06/25 12:05:25     44s] Output for physical terminals
+[06/25 12:05:25     44s] Output for logical terminals
+[06/25 12:05:25     44s] Output for regular nets
+[06/25 12:05:25     44s] Output for special nets and metal fills
+[06/25 12:05:25     44s] Output for via structure generation total number 18
+[06/25 12:05:25     44s] Statistics for GDS generated (version 3)
+[06/25 12:05:25     44s] ----------------------------------------
+[06/25 12:05:25     44s] Stream Out Layer Mapping Information:
+[06/25 12:05:25     44s] GDS Layer Number          GDS Layer Name
+[06/25 12:05:25     44s] ----------------------------------------
+[06/25 12:05:25     44s]     191                             COMP
+[06/25 12:05:25     44s]     192                          DIEAREA
+[06/25 12:05:25     44s]     181                           Metal9
+[06/25 12:05:25     44s]     179                           Metal9
+[06/25 12:05:25     44s]     178                           Metal9
+[06/25 12:05:25     44s]     177                           Metal9
+[06/25 12:05:25     44s]     176                           Metal9
+[06/25 12:05:25     44s]     175                             Via8
+[06/25 12:05:25     44s]     174                             Via8
+[06/25 12:05:25     44s]     170                             Via8
+[06/25 12:05:25     44s]     160                           Metal8
+[06/25 12:05:25     44s]     158                           Metal8
+[06/25 12:05:25     44s]     157                           Metal8
+[06/25 12:05:25     44s]     156                           Metal8
+[06/25 12:05:25     44s]     155                           Metal8
+[06/25 12:05:25     44s]     154                             Via7
+[06/25 12:05:25     44s]     153                             Via7
+[06/25 12:05:25     44s]     149                             Via7
+[06/25 12:05:25     44s]     139                           Metal7
+[06/25 12:05:25     44s]     137                           Metal7
+[06/25 12:05:25     44s]     136                           Metal7
+[06/25 12:05:25     44s]     135                           Metal7
+[06/25 12:05:25     44s]     134                           Metal7
+[06/25 12:05:25     44s]     133                             Via6
+[06/25 12:05:25     44s]     132                             Via6
+[06/25 12:05:25     44s]     131                             Via6
+[06/25 12:05:25     44s]     130                             Via6
+[06/25 12:05:25     44s]     129                             Via6
+[06/25 12:05:25     44s]     128                             Via6
+[06/25 12:05:25     44s]     127                             Via6
+[06/25 12:05:25     44s]     122                           Metal6
+[06/25 12:05:25     44s]     121                           Metal6
+[06/25 12:05:25     44s]     120                           Metal6
+[06/25 12:05:25     44s]     119                           Metal6
+[06/25 12:05:25     44s]     118                           Metal6
+[06/25 12:05:25     44s]     53                            Metal3
+[06/25 12:05:25     44s]     52                            Metal3
+[06/25 12:05:25     44s]     185                           Metal9
+[06/25 12:05:25     44s]     48                              Via2
+[06/25 12:05:25     44s]     29                            Metal2
+[06/25 12:05:25     44s]     180                           Metal9
+[06/25 12:05:25     44s]     47                              Via2
+[06/25 12:05:25     44s]     182                           Metal9
+[06/25 12:05:25     44s]     44                              Via2
+[06/25 12:05:25     44s]     43                              Via2
+[06/25 12:05:25     44s]     172                             Via8
+[06/25 12:05:25     44s]     38                            Metal2
+[06/25 12:05:25     44s]     95                            Metal5
+[06/25 12:05:25     44s]     36                            Metal2
+[06/25 12:05:25     44s]     93                            Metal5
+[06/25 12:05:25     44s]     112                             Via5
+[06/25 12:05:25     44s]     55                            Metal3
+[06/25 12:05:25     44s]     113                           Metal6
+[06/25 12:05:25     44s]     32                            Metal2
+[06/25 12:05:25     44s]     54                            Metal3
+[06/25 12:05:25     44s]     31                            Metal2
+[06/25 12:05:25     44s]     107                             Via5
+[06/25 12:05:25     44s]     30                            Metal2
+[06/25 12:05:25     44s]     49                              Via2
+[06/25 12:05:25     44s]     106                             Via5
+[06/25 12:05:25     44s]     33                            Metal2
+[06/25 12:05:25     44s]     109                             Via5
+[06/25 12:05:25     44s]     10                            Metal1
+[06/25 12:05:25     44s]     86                              Via4
+[06/25 12:05:25     44s]     50                            Metal3
+[06/25 12:05:25     44s]     69                              Via3
+[06/25 12:05:25     44s]     143                           Metal7
+[06/25 12:05:25     44s]     6                               Cont
+[06/25 12:05:25     44s]     169                             Via8
+[06/25 12:05:25     44s]     35                            Metal2
+[06/25 12:05:25     44s]     8                             Metal1
+[06/25 12:05:25     44s]     164                           Metal8
+[06/25 12:05:25     44s]     27                              Via1
+[06/25 12:05:25     44s]     141                           Metal7
+[06/25 12:05:25     44s]     3                               Cont
+[06/25 12:05:25     44s]     51                            Metal3
+[06/25 12:05:25     44s]     70                              Via3
+[06/25 12:05:25     44s]     7                               Cont
+[06/25 12:05:25     44s]     64                              Via3
+[06/25 12:05:25     44s]     173                             Via8
+[06/25 12:05:25     44s]     34                            Metal2
+[06/25 12:05:25     44s]     92                            Metal5
+[06/25 12:05:25     44s]     111                             Via5
+[06/25 12:05:25     44s]     11                            Metal1
+[06/25 12:05:25     44s]     142                           Metal7
+[06/25 12:05:25     44s]     4                               Cont
+[06/25 12:05:25     44s]     9                             Metal1
+[06/25 12:05:25     44s]     28                              Via1
+[06/25 12:05:25     44s]     85                              Via4
+[06/25 12:05:25     44s]     138                           Metal7
+[06/25 12:05:25     44s]     5                               Cont
+[06/25 12:05:25     44s]     12                            Metal1
+[06/25 12:05:25     44s]     88                              Via4
+[06/25 12:05:25     44s]     183                           Metal9
+[06/25 12:05:25     44s]     45                              Via2
+[06/25 12:05:25     44s]     22                              Via1
+[06/25 12:05:25     44s]     152                             Via7
+[06/25 12:05:25     44s]     13                            Metal1
+[06/25 12:05:25     44s]     71                            Metal4
+[06/25 12:05:25     44s]     90                              Via4
+[06/25 12:05:25     44s]     184                           Metal9
+[06/25 12:05:25     44s]     46                              Via2
+[06/25 12:05:25     44s]     161                           Metal8
+[06/25 12:05:25     44s]     23                              Via1
+[06/25 12:05:25     44s]     171                             Via8
+[06/25 12:05:25     44s]     37                            Metal2
+[06/25 12:05:25     44s]     94                            Metal5
+[06/25 12:05:25     44s]     148                             Via7
+[06/25 12:05:25     44s]     14                            Metal1
+[06/25 12:05:25     44s]     15                            Metal1
+[06/25 12:05:25     44s]     72                            Metal4
+[06/25 12:05:25     44s]     91                              Via4
+[06/25 12:05:25     44s]     150                             Via7
+[06/25 12:05:25     44s]     16                            Metal1
+[06/25 12:05:25     44s]     73                            Metal4
+[06/25 12:05:25     44s]     159                           Metal8
+[06/25 12:05:25     44s]     26                              Via1
+[06/25 12:05:25     44s]     151                             Via7
+[06/25 12:05:25     44s]     17                            Metal1
+[06/25 12:05:25     44s]     74                            Metal4
+[06/25 12:05:25     44s]     1                               Cont
+[06/25 12:05:25     44s]     162                           Metal8
+[06/25 12:05:25     44s]     24                              Via1
+[06/25 12:05:25     44s]     140                           Metal7
+[06/25 12:05:25     44s]     2                               Cont
+[06/25 12:05:25     44s]     163                           Metal8
+[06/25 12:05:25     44s]     25                              Via1
+[06/25 12:05:25     44s]     56                            Metal3
+[06/25 12:05:25     44s]     57                            Metal3
+[06/25 12:05:25     44s]     114                           Metal6
+[06/25 12:05:25     44s]     58                            Metal3
+[06/25 12:05:25     44s]     115                           Metal6
+[06/25 12:05:25     44s]     59                            Metal3
+[06/25 12:05:25     44s]     116                           Metal6
+[06/25 12:05:25     44s]     65                              Via3
+[06/25 12:05:25     44s]     66                              Via3
+[06/25 12:05:25     44s]     67                              Via3
+[06/25 12:05:25     44s]     68                              Via3
+[06/25 12:05:25     44s]     75                            Metal4
+[06/25 12:05:25     44s]     76                            Metal4
+[06/25 12:05:25     44s]     77                            Metal4
+[06/25 12:05:25     44s]     78                            Metal4
+[06/25 12:05:25     44s]     79                            Metal4
+[06/25 12:05:25     44s]     80                            Metal4
+[06/25 12:05:25     44s]     87                              Via4
+[06/25 12:05:25     44s]     89                              Via4
+[06/25 12:05:25     44s]     96                            Metal5
+[06/25 12:05:25     44s]     97                            Metal5
+[06/25 12:05:25     44s]     98                            Metal5
+[06/25 12:05:25     44s]     99                            Metal5
+[06/25 12:05:25     44s]     100                           Metal5
+[06/25 12:05:25     44s]     101                           Metal5
+[06/25 12:05:25     44s]     108                             Via5
+[06/25 12:05:25     44s]     110                             Via5
+[06/25 12:05:25     44s]     117                           Metal6
+[06/25 12:05:25     44s]     189                           Metal9
+[06/25 12:05:25     44s]     188                           Metal9
+[06/25 12:05:25     44s]     187                           Metal9
+[06/25 12:05:25     44s]     186                           Metal9
+[06/25 12:05:25     44s]     168                           Metal8
+[06/25 12:05:25     44s]     167                           Metal8
+[06/25 12:05:25     44s]     166                           Metal8
+[06/25 12:05:25     44s]     165                           Metal8
+[06/25 12:05:25     44s]     147                           Metal7
+[06/25 12:05:25     44s]     146                           Metal7
+[06/25 12:05:25     44s]     145                           Metal7
+[06/25 12:05:25     44s]     144                           Metal7
+[06/25 12:05:25     44s]     63                            Metal3
+[06/25 12:05:25     44s]     62                            Metal3
+[06/25 12:05:25     44s]     39                            Metal2
+[06/25 12:05:25     44s]     105                           Metal5
+[06/25 12:05:25     44s]     103                           Metal5
+[06/25 12:05:25     44s]     123                           Metal6
+[06/25 12:05:25     44s]     42                            Metal2
+[06/25 12:05:25     44s]     41                            Metal2
+[06/25 12:05:25     44s]     40                            Metal2
+[06/25 12:05:25     44s]     20                            Metal1
+[06/25 12:05:25     44s]     60                            Metal3
+[06/25 12:05:25     44s]     18                            Metal1
+[06/25 12:05:25     44s]     61                            Metal3
+[06/25 12:05:25     44s]     102                           Metal5
+[06/25 12:05:25     44s]     21                            Metal1
+[06/25 12:05:25     44s]     19                            Metal1
+[06/25 12:05:25     44s]     81                            Metal4
+[06/25 12:05:25     44s]     104                           Metal5
+[06/25 12:05:25     44s]     82                            Metal4
+[06/25 12:05:25     44s]     83                            Metal4
+[06/25 12:05:25     44s]     84                            Metal4
+[06/25 12:05:25     44s]     124                           Metal6
+[06/25 12:05:25     44s]     125                           Metal6
+[06/25 12:05:25     44s]     126                           Metal6
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] Stream Out Information Processed for GDS version 3:
+[06/25 12:05:25     44s] Units: 2000 DBU
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] Object                             Count
+[06/25 12:05:25     44s] ----------------------------------------
+[06/25 12:05:25     44s] Instances                            827
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] Ports/Pins                            85
+[06/25 12:05:25     44s]     metal layer Metal2                42
+[06/25 12:05:25     44s]     metal layer Metal3                29
+[06/25 12:05:25     44s]     metal layer Metal4                 8
+[06/25 12:05:25     44s]     metal layer Metal5                 5
+[06/25 12:05:25     44s]     metal layer Metal6                 1
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] Nets                                9739
+[06/25 12:05:25     44s]     metal layer Metal1               636
+[06/25 12:05:25     44s]     metal layer Metal2              6190
+[06/25 12:05:25     44s]     metal layer Metal3              2652
+[06/25 12:05:25     44s]     metal layer Metal4               252
+[06/25 12:05:25     44s]     metal layer Metal5                 8
+[06/25 12:05:25     44s]     metal layer Metal6                 1
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s]     Via Instances                   5575
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] Special Nets                         150
+[06/25 12:05:25     44s]     metal layer Metal1               138
+[06/25 12:05:25     44s]     metal layer Metal8                 8
+[06/25 12:05:25     44s]     metal layer Metal9                 4
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s]     Via Instances                    660
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] Metal Fills                            0
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s]     Via Instances                      0
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] Metal FillOPCs                         0
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s]     Via Instances                      0
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] Metal FillDRCs                         0
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s]     Via Instances                      0
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] Text                                 877
+[06/25 12:05:25     44s]     metal layer Metal1               113
+[06/25 12:05:25     44s]     metal layer Metal2               584
+[06/25 12:05:25     44s]     metal layer Metal3               158
+[06/25 12:05:25     44s]     metal layer Metal4                14
+[06/25 12:05:25     44s]     metal layer Metal5                 5
+[06/25 12:05:25     44s]     metal layer Metal6                 1
+[06/25 12:05:25     44s]     metal layer Metal8                 2
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] Blockages                              0
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] Custom Text                            0
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] Custom Box                             0
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] Trim Metal                             0
+[06/25 12:05:25     44s] 
+[06/25 12:05:25     44s] ######Streamout is finished!
+[06/25 12:05:44     45s] <CMD> saveNetlist memory_physicalnetlist.v
+[06/25 12:05:44     45s] Writing Netlist "memory_physicalnetlist.v" ...
+[06/25 12:06:26     48s] **ERROR: (IMPSYT-6000):	No Object Selected.
+[06/25 12:07:27     52s] <CMD> zoomBox 117.47100 77.48050 112.60350 66.19650
+[06/25 12:07:28     52s] <CMD> zoomBox 108.18550 68.09450 122.37300 75.02450
+[06/25 12:07:29     52s] <CMD> zoomBox 111.08750 69.23550 119.80050 73.49150
+[06/25 12:07:29     52s] <CMD> zoomBox 113.28900 70.11600 117.83800 72.33800
+[06/25 12:07:30     52s] <CMD> zoomBox 114.44100 70.57800 116.81700 71.73850
+[06/25 12:07:30     52s] <CMD> zoomBox 115.14150 70.85800 116.19550 71.37300
+[06/25 12:07:30     52s] <CMD> zoomBox 115.35700 70.94450 116.00500 71.26100
+[06/25 12:07:31     52s] <CMD> fit
+[06/25 12:07:57     55s] 
+--------------------------------------------------------------------------------
+Exiting Innovus on Thu Jun 25 12:07:57 2026
+  Total CPU time:     0:00:58
+  Total real time:    0:06:46
+  Peak memory (main): 1587.74MB
+
+[06/25 12:07:57     55s] 
+[06/25 12:07:57     55s] *** Memory Usage v#1 (Current mem = 1826.988M, initial mem = 483.863M) ***
+[06/25 12:07:57     55s] 
+[06/25 12:07:57     55s] *** Summary of all messages that are not suppressed in this session:
+[06/25 12:07:57     55s] Severity  ID               Count  Summary                                  
+[06/25 12:07:57     55s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[06/25 12:07:57     55s] WARNING   IMPLF-105            2  The layer '%s' specified in SAMENET spac...
+[06/25 12:07:57     55s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[06/25 12:07:57     55s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[06/25 12:07:57     55s] ERROR     IMPSYT-6000          2  No Object Selected.                      
+[06/25 12:07:57     55s] WARNING   IMPVL-159          958  Pin '%s' of cell '%s' is defined in LEF ...
+[06/25 12:07:57     55s] WARNING   IMPOPT-3602          1  The specified path group name %s is not ...
+[06/25 12:07:57     55s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[06/25 12:07:57     55s] WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+[06/25 12:07:57     55s] *** Message Summary: 969 warning(s), 2 error(s)
+[06/25 12:07:57     55s] 
+[06/25 12:07:57     55s] --- Ending "Innovus" (totcpu=0:00:55.0, real=0:06:45, mem=1827.0M) ---
